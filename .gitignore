@@ -71,3 +71,6 @@ dist-ssr/
 # Temporary folders
 tmp/
 temp/
+
+# Environment variables
+.env*
